@@ -7,7 +7,6 @@ rust-version = "1.85"
 description = "An implementation of Gorilla compression for Rust"
 documentation = "https://docs.rs/gorilla"
 readme = "README.md"
-homepage = "https://github.com/udoprog/gorilla"
 repository = "https://github.com/udoprog/gorilla"
 license = "MIT OR Apache-2.0"
 keywords = ["compression", "gorilla", "series", "time"]
